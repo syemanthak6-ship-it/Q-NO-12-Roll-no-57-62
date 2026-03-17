@@ -1,0 +1,11 @@
+Steps:
+Placed 'HELLO' at (0,0) H
+Placed 'WORLD' at (1,0) H
+Placed 'LEVEL' at (2,0) H
+
+Final Grid:
+H E L L O
+W O R L D
+L E V E L
+- - - - -
+- - - - -
